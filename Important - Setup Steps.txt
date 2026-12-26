@@ -17,17 +17,17 @@ Step 2 - Download and Install MinGW.
 
 Step 3 - Download graphics.h, winbgim.h and libbgi.a files from github
 
-	 Link - 
+	 Link - https://github.com/govindahumagain14/Computer-Graphics-Lab-Setup-VS-Code
 
-Step 4 - Copy Step 3 files into MinGW include & lib folders
+Step 4 - Copy Step 3 files into MinGW include & lib folders.
 
-Step 5 - Configure tasks.json in VS Code.
+Step 5 - Configure tasks.json in VS Code. 
+
+	 Create .vscode folder and create tasks.json file inside .vscode. Copy and Paste code in tasks.json file.
 
 Step 6 - Configure settings.json in VS Code.
-	
-	 Important Note:
 
-	 In settings.json, make sure to add the following text:
+	 In settings.json, add the following text:
 
 	 -lbgi -lgdi32 -lcomdlg32 -luuid -loleaut32 -lole32
 
