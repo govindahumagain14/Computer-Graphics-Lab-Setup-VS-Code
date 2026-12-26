@@ -1,0 +1,34 @@
+
+Step 1 - Download and Install Visual Studio Code. 
+
+	 Link - https://code.visualstudio.com/
+
+	 After Installation go to Extensions tab and Install below listed 3 extensions.
+		1.C/C++  - by Microsoft
+		2.Code Runner
+		3.exe Runner
+
+Step 2 - Download and Install MinGW.
+
+	 Link - https://sourceforge.net/projects/mingw/
+
+	 Select(mark for installation) – mingw32-base, mingw32-gcc-g++ and msys-base. 
+	 After marking go to installation menu and select apply changes.
+
+Step 3 - Download graphics.h, winbgim.h and libbgi.a files from github
+
+	 Link - 
+
+Step 4 - Copy Step 3 files into MinGW include & lib folders
+
+Step 5 - Configure tasks.json in VS Code.
+
+Step 6 - Configure settings.json in VS Code.
+	
+	 Important Note:
+
+	 In settings.json, make sure to add the following text:
+
+	 -lbgi -lgdi32 -lcomdlg32 -luuid -loleaut32 -lole32
+
+Step 7 - Run sample programs like line.cpp and circle.cpp
