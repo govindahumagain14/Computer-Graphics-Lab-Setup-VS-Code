@@ -4,7 +4,7 @@ Step 1 - Download and Install Visual Studio Code.
 	 Link - https://code.visualstudio.com/
 
 	 After Installation go to Extensions tab and Install below listed 3 extensions.
-		1.C/C++  - by Microsoft
+		1.C/C++ and C/C++ Extension Pack - by Microsoft
 		2.Code Runner
 		3.exe Runner
 
@@ -15,20 +15,26 @@ Step 2 - Download and Install MinGW.
 	 Select(mark for installation) – mingw32-base, mingw32-gcc-g++ and msys-base. 
 	 After marking go to installation menu and select apply changes.
 
-Step 3 - Download graphics.h, winbgim.h and libbgi.a files from github
+Step 3 - Set Path of MinGW/bin in Environment Variables.
+	  
+	 Go to C:\MinGW\bin and copy the path and open Environment Variables and Paste to System Variables Path section. 
+
+Step 4 - Download graphics.h, winbgim.h and libbgi.a files from github
 
 	 Link - https://github.com/govindahumagain14/Computer-Graphics-Lab-Setup-VS-Code
 
-Step 4 - Copy Step 3 files into MinGW include & lib folders.
+Step 5 - Copy Step 3 files into MinGW include & lib folders.
+	 
+	 Copy and Paste graphics.h, winbgim.h into MinGW include folder and libbgi.a in lib folder.
 
-Step 5 - Configure tasks.json in VS Code. 
+Step 6 - Configure tasks.json in VS Code. 
 
 	 Create .vscode folder and create tasks.json file inside .vscode. Copy and Paste code in tasks.json file.
 
-Step 6 - Configure settings.json in VS Code.
+Step 7 - Configure settings.json in VS Code.
 
 	 In settings.json, add the following text:
 
 	 -lbgi -lgdi32 -lcomdlg32 -luuid -loleaut32 -lole32
 
-Step 7 - Run sample programs like line.cpp and circle.cpp
+Step 8 - Run sample programs like line.cpp and circle.cpp
